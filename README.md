@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/jeba57/Leetcode_Solutions/tree/master/0844-backspace-string-compare) |
 | [1108-defanging-an-ip-address](https://github.com/jeba57/Leetcode_Solutions/tree/master/1108-defanging-an-ip-address) |
 | [1528-shuffle-string](https://github.com/jeba57/Leetcode_Solutions/tree/master/1528-shuffle-string) |
+| [1678-goal-parser-interpretation](https://github.com/jeba57/Leetcode_Solutions/tree/master/1678-goal-parser-interpretation) |
 | [1768-merge-strings-alternately](https://github.com/jeba57/Leetcode_Solutions/tree/master/1768-merge-strings-alternately) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/jeba57/Leetcode_Solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 ## Greedy
