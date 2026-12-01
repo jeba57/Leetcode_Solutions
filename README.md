@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [1859-sorting-the-sentence](https://github.com/jeba57/Leetcode_Solutions/tree/master/1859-sorting-the-sentence) |
 | [2094-finding-3-digit-even-numbers](https://github.com/jeba57/Leetcode_Solutions/tree/master/2094-finding-3-digit-even-numbers) |
 ## Linked List
 |  |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1528-shuffle-string](https://github.com/jeba57/Leetcode_Solutions/tree/master/1528-shuffle-string) |
 | [1678-goal-parser-interpretation](https://github.com/jeba57/Leetcode_Solutions/tree/master/1678-goal-parser-interpretation) |
 | [1768-merge-strings-alternately](https://github.com/jeba57/Leetcode_Solutions/tree/master/1768-merge-strings-alternately) |
+| [1859-sorting-the-sentence](https://github.com/jeba57/Leetcode_Solutions/tree/master/1859-sorting-the-sentence) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/jeba57/Leetcode_Solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 ## Greedy
 |  |
@@ -143,4 +145,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0844-backspace-string-compare](https://github.com/jeba57/Leetcode_Solutions/tree/master/0844-backspace-string-compare) |
+## Bubble Sort
+|  |
+| ------- |
+| [1859-sorting-the-sentence](https://github.com/jeba57/Leetcode_Solutions/tree/master/1859-sorting-the-sentence) |
 <!---LeetCode Topics End-->
