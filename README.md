@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/jeba57/Leetcode_Solutions/tree/master/0010-regular-expression-matching) |
 | [0013-roman-to-integer](https://github.com/jeba57/Leetcode_Solutions/tree/master/0013-roman-to-integer) |
 | [0044-wildcard-matching](https://github.com/jeba57/Leetcode_Solutions/tree/master/0044-wildcard-matching) |
+| [0065-valid-number](https://github.com/jeba57/Leetcode_Solutions/tree/master/0065-valid-number) |
 | [0241-different-ways-to-add-parentheses](https://github.com/jeba57/Leetcode_Solutions/tree/master/0241-different-ways-to-add-parentheses) |
 | [0273-integer-to-english-words](https://github.com/jeba57/Leetcode_Solutions/tree/master/0273-integer-to-english-words) |
 | [0392-is-subsequence](https://github.com/jeba57/Leetcode_Solutions/tree/master/0392-is-subsequence) |
