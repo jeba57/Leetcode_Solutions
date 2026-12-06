@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/jeba57/Leetcode_Solutions/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/jeba57/Leetcode_Solutions/tree/master/0283-move-zeroes) |
 | [0392-is-subsequence](https://github.com/jeba57/Leetcode_Solutions/tree/master/0392-is-subsequence) |
+| [0777-swap-adjacent-in-lr-string](https://github.com/jeba57/Leetcode_Solutions/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0844-backspace-string-compare](https://github.com/jeba57/Leetcode_Solutions/tree/master/0844-backspace-string-compare) |
 | [1768-merge-strings-alternately](https://github.com/jeba57/Leetcode_Solutions/tree/master/1768-merge-strings-alternately) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/jeba57/Leetcode_Solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0241-different-ways-to-add-parentheses](https://github.com/jeba57/Leetcode_Solutions/tree/master/0241-different-ways-to-add-parentheses) |
 | [0273-integer-to-english-words](https://github.com/jeba57/Leetcode_Solutions/tree/master/0273-integer-to-english-words) |
 | [0392-is-subsequence](https://github.com/jeba57/Leetcode_Solutions/tree/master/0392-is-subsequence) |
+| [0777-swap-adjacent-in-lr-string](https://github.com/jeba57/Leetcode_Solutions/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0844-backspace-string-compare](https://github.com/jeba57/Leetcode_Solutions/tree/master/0844-backspace-string-compare) |
 | [1108-defanging-an-ip-address](https://github.com/jeba57/Leetcode_Solutions/tree/master/1108-defanging-an-ip-address) |
 | [1528-shuffle-string](https://github.com/jeba57/Leetcode_Solutions/tree/master/1528-shuffle-string) |
