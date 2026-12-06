@@ -26,7 +26,6 @@ class Solution {
                 return i == start.length() && j == result.length();
             }
 
-            // Characters must match
             if (start.charAt(i) != result.charAt(j)) {
                 return false;
             }
