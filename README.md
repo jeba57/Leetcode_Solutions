@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0060-permutation-sequence](https://github.com/jeba57/Leetcode_Solutions/tree/master/0060-permutation-sequence) |
 | [0066-plus-one](https://github.com/jeba57/Leetcode_Solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/jeba57/Leetcode_Solutions/tree/master/0069-sqrtx) |
+| [0168-excel-sheet-column-title](https://github.com/jeba57/Leetcode_Solutions/tree/master/0168-excel-sheet-column-title) |
 | [0227-basic-calculator-ii](https://github.com/jeba57/Leetcode_Solutions/tree/master/0227-basic-calculator-ii) |
 | [0231-power-of-two](https://github.com/jeba57/Leetcode_Solutions/tree/master/0231-power-of-two) |
 | [0233-number-of-digit-one](https://github.com/jeba57/Leetcode_Solutions/tree/master/0233-number-of-digit-one) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/jeba57/Leetcode_Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0044-wildcard-matching](https://github.com/jeba57/Leetcode_Solutions/tree/master/0044-wildcard-matching) |
 | [0065-valid-number](https://github.com/jeba57/Leetcode_Solutions/tree/master/0065-valid-number) |
+| [0168-excel-sheet-column-title](https://github.com/jeba57/Leetcode_Solutions/tree/master/0168-excel-sheet-column-title) |
 | [0227-basic-calculator-ii](https://github.com/jeba57/Leetcode_Solutions/tree/master/0227-basic-calculator-ii) |
 | [0241-different-ways-to-add-parentheses](https://github.com/jeba57/Leetcode_Solutions/tree/master/0241-different-ways-to-add-parentheses) |
 | [0273-integer-to-english-words](https://github.com/jeba57/Leetcode_Solutions/tree/master/0273-integer-to-english-words) |
