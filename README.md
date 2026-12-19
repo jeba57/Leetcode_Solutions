@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/jeba57/Leetcode_Solutions/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/jeba57/Leetcode_Solutions/tree/master/0027-remove-element) |
 | [0066-plus-one](https://github.com/jeba57/Leetcode_Solutions/tree/master/0066-plus-one) |
 | [0283-move-zeroes](https://github.com/jeba57/Leetcode_Solutions/tree/master/0283-move-zeroes) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/jeba57/Leetcode_Solutions/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/jeba57/Leetcode_Solutions/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/jeba57/Leetcode_Solutions/tree/master/0283-move-zeroes) |
 | [0392-is-subsequence](https://github.com/jeba57/Leetcode_Solutions/tree/master/0392-is-subsequence) |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/jeba57/Leetcode_Solutions/tree/master/0015-3sum) |
 | [1859-sorting-the-sentence](https://github.com/jeba57/Leetcode_Solutions/tree/master/1859-sorting-the-sentence) |
 | [2094-finding-3-digit-even-numbers](https://github.com/jeba57/Leetcode_Solutions/tree/master/2094-finding-3-digit-even-numbers) |
 ## Linked List
