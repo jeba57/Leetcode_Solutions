@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0848-shifting-letters](https://github.com/jeba57/Leetcode_Solutions/tree/master/0848-shifting-letters) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/jeba57/Leetcode_Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1470-shuffle-the-array](https://github.com/jeba57/Leetcode_Solutions/tree/master/1470-shuffle-the-array) |
+| [1499-max-value-of-equation](https://github.com/jeba57/Leetcode_Solutions/tree/master/1499-max-value-of-equation) |
 | [1528-shuffle-string](https://github.com/jeba57/Leetcode_Solutions/tree/master/1528-shuffle-string) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/jeba57/Leetcode_Solutions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [2094-finding-3-digit-even-numbers](https://github.com/jeba57/Leetcode_Solutions/tree/master/2094-finding-3-digit-even-numbers) |
@@ -181,4 +182,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/jeba57/Leetcode_Solutions/tree/master/0036-valid-sudoku) |
+## Queue
+|  |
+| ------- |
+| [1499-max-value-of-equation](https://github.com/jeba57/Leetcode_Solutions/tree/master/1499-max-value-of-equation) |
+## Sliding Window
+|  |
+| ------- |
+| [1499-max-value-of-equation](https://github.com/jeba57/Leetcode_Solutions/tree/master/1499-max-value-of-equation) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1499-max-value-of-equation](https://github.com/jeba57/Leetcode_Solutions/tree/master/1499-max-value-of-equation) |
+## Monotonic Queue
+|  |
+| ------- |
+| [1499-max-value-of-equation](https://github.com/jeba57/Leetcode_Solutions/tree/master/1499-max-value-of-equation) |
 <!---LeetCode Topics End-->
