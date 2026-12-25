@@ -12,7 +12,6 @@ class Solution {
             int x = p[0];
             int y = p[1];
 
-            // Remove points outside the valid window
             while (!dq.isEmpty() && x - dq.peekFirst()[1] > k) {
                 dq.pollFirst();
             }
